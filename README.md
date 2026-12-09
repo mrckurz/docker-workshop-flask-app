@@ -85,7 +85,9 @@ Visit `http://localhost:5001` in your browser 🎉
 
 ## 🐳 Running with Docker
 
-To containerize the project with Docker, follow the following steps:
+To containerize the project with Docker, follow these steps.
+
+The `Dockerfile` in the `main` branch only contains the base image and comments. Complete it first (workdir, copy requirements, install, copy app, start command).
 
 ### ✅ Step 1: Build the image
 ```bash
@@ -99,15 +101,22 @@ docker run -p 5001:5001 flask-docker-app
 
 Then open: `http://localhost:5001`
 
+### ✅ Step 3: Clean up
+```bash
+docker ps                      # find the container ID or name
+docker stop <container>        # stop the container
+docker rm <container>          # remove the container
+```
+
 ---
 
 ## 📁 Project Structure
 
 ```
-flask_app/
+docker-workshop-flask-app/
 ├── app.py              # The main Flask application
-├── requirements.txt    # Python dependencies
-└── Dockerfile          # Docker build instructions
+├── requirements.txt    # Python dependencies (pinned version)
+└── Dockerfile          # Docker build instructions (to be completed in the workshop)
 ```
 
 ---

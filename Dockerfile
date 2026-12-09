@@ -1,8 +1,8 @@
-FROM python:3.9-slim
+FROM python:3.13-slim
 # change workdir to /app
 WORKDIR /app
 
-# Copy the requirments
+# Copy the requirements
 COPY requirements.txt .
 
 # install requirements with pip install
